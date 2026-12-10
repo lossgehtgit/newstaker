@@ -9,227 +9,15 @@
   "days": [
    {
     "cold": {
-     "temp": 0,
-     "time": "02:00"
-    },
-    "date": "2026-12-09",
-    "day": "HEUTE",
-    "hi": 4,
-    "hot": {
-     "temp": 4,
-     "time": "23:00"
-    },
-    "hours": [
-     {
-      "hour": "00:00",
-      "icon": "❄︎",
-      "isNow": false,
-      "label": "Schnee",
-      "precip": 0.1,
-      "temp": 1
-     },
-     {
-      "hour": "01:00",
-      "icon": "❄︎",
-      "isNow": false,
-      "label": "Schnee",
-      "precip": 0.1,
-      "temp": 0
-     },
-     {
-      "hour": "02:00",
-      "icon": "❄︎",
-      "isNow": false,
-      "label": "Schnee",
-      "precip": 0,
-      "temp": 0
-     },
-     {
-      "hour": "03:00",
-      "icon": "❄︎",
-      "isNow": false,
-      "label": "Schnee",
-      "precip": 0,
-      "temp": 0
-     },
-     {
-      "hour": "04:00",
-      "icon": "❄︎",
-      "isNow": false,
-      "label": "Schnee",
-      "precip": 0.3,
-      "temp": 0
-     },
-     {
-      "hour": "05:00",
-      "icon": "❄︎",
-      "isNow": false,
-      "label": "Schnee",
-      "precip": 0.4,
-      "temp": 0
-     },
-     {
-      "hour": "06:00",
-      "icon": "☁︎",
-      "isNow": false,
-      "label": "bewölkt",
-      "precip": 0,
-      "temp": 1
-     },
-     {
-      "hour": "07:00",
-      "icon": "☁︎",
-      "isNow": false,
-      "label": "bewölkt",
-      "precip": 0,
-      "temp": 1
-     },
-     {
-      "hour": "08:00",
-      "icon": "☁︎",
-      "isNow": false,
-      "label": "bewölkt",
-      "precip": 0,
-      "temp": 1
-     },
-     {
-      "hour": "09:00",
-      "icon": "☁︎",
-      "isNow": false,
-      "label": "bewölkt",
-      "precip": 0,
-      "temp": 1
-     },
-     {
-      "hour": "10:00",
-      "icon": "❄︎",
-      "isNow": false,
-      "label": "Schnee",
-      "precip": 0,
-      "temp": 1
-     },
-     {
-      "hour": "11:00",
-      "icon": "❄︎",
-      "isNow": false,
-      "label": "Schnee",
-      "precip": 0.2,
-      "temp": 1
-     },
-     {
-      "hour": "12:00",
-      "icon": "❄︎",
-      "isNow": false,
-      "label": "Schnee",
-      "precip": 0.4,
-      "temp": 1
-     },
-     {
-      "hour": "13:00",
-      "icon": "❄︎",
-      "isNow": false,
-      "label": "Schnee",
-      "precip": 0.5,
-      "temp": 1
-     },
-     {
-      "hour": "14:00",
-      "icon": "❄︎",
-      "isNow": false,
-      "label": "Schnee",
-      "precip": 0.1,
-      "temp": 1
-     },
-     {
-      "hour": "15:00",
-      "icon": "❄︎",
-      "isNow": false,
-      "label": "Schnee",
-      "precip": 0.4,
-      "temp": 1
-     },
-     {
-      "hour": "16:00",
-      "icon": "☂︎",
-      "isNow": false,
-      "label": "Regen",
-      "precip": 0.1,
-      "temp": 2
-     },
-     {
-      "hour": "17:00",
-      "icon": "☂︎",
-      "isNow": false,
-      "label": "Regen",
-      "precip": 0.8,
-      "temp": 2
-     },
-     {
-      "hour": "18:00",
-      "icon": "☂︎",
-      "isNow": false,
-      "label": "Regen",
-      "precip": 0.3,
-      "temp": 3
-     },
-     {
-      "hour": "19:00",
-      "icon": "☂︎",
-      "isNow": true,
-      "label": "Regen",
-      "precip": 1.3,
-      "temp": 3
-     },
-     {
-      "hour": "20:00",
-      "icon": "☂︎",
-      "isNow": false,
-      "label": "Regen",
-      "precip": 0.9,
-      "temp": 3
-     },
-     {
-      "hour": "21:00",
-      "icon": "☂︎",
-      "isNow": false,
-      "label": "Regen",
-      "precip": 0.2,
-      "temp": 3
-     },
-     {
-      "hour": "22:00",
-      "icon": "☂︎",
-      "isNow": false,
-      "label": "Regen",
-      "precip": 0,
-      "temp": 3
-     },
-     {
-      "hour": "23:00",
-      "icon": "☂︎",
-      "isNow": false,
-      "label": "Regen",
-      "precip": 0.1,
-      "temp": 4
-     }
-    ],
-    "icon": "❄︎",
-    "label": "Schnee",
-    "lo": 0,
-    "sunrise": "07:51",
-    "sunset": "16:19"
-   },
-   {
-    "cold": {
      "temp": 4,
      "time": "00:00"
     },
     "date": "2026-12-10",
-    "day": "DO",
+    "day": "HEUTE",
     "hi": 7,
     "hot": {
      "temp": 7,
-     "time": "17:00"
+     "time": "14:00"
     },
     "hours": [
      {
@@ -237,7 +25,7 @@
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0,
+      "precip": 0.5,
       "temp": 4
      },
      {
@@ -245,7 +33,7 @@
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0.2,
+      "precip": 0.4,
       "temp": 4
      },
      {
@@ -261,7 +49,7 @@
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0.5,
+      "precip": 0.1,
       "temp": 4
      },
      {
@@ -269,7 +57,7 @@
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0.5,
+      "precip": 0.4,
       "temp": 4
      },
      {
@@ -285,7 +73,7 @@
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0,
+      "precip": 0.3,
       "temp": 4
      },
      {
@@ -293,13 +81,13 @@
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0,
+      "precip": 0.1,
       "temp": 4
      },
      {
       "hour": "08:00",
       "icon": "☂︎",
-      "isNow": false,
+      "isNow": true,
       "label": "Regen",
       "precip": 0,
       "temp": 5
@@ -317,15 +105,15 @@
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0.3,
+      "precip": 0,
       "temp": 5
      },
      {
       "hour": "11:00",
-      "icon": "☂︎",
+      "icon": "☁︎",
       "isNow": false,
-      "label": "Regen",
-      "precip": 0.2,
+      "label": "bewölkt",
+      "precip": 0,
       "temp": 6
      },
      {
@@ -333,23 +121,23 @@
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0.4,
-      "temp": 6
+      "precip": 0,
+      "temp": 7
      },
      {
       "hour": "13:00",
-      "icon": "☂︎",
+      "icon": "☁︎",
       "isNow": false,
-      "label": "Regen",
-      "precip": 0.4,
-      "temp": 6
+      "label": "bewölkt",
+      "precip": 0,
+      "temp": 7
      },
      {
       "hour": "14:00",
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0.6,
+      "precip": 0.1,
       "temp": 7
      },
      {
@@ -357,7 +145,7 @@
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0.8,
+      "precip": 0.4,
       "temp": 7
      },
      {
@@ -365,7 +153,7 @@
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 1.1,
+      "precip": 1.0,
       "temp": 7
      },
      {
@@ -373,7 +161,7 @@
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0.8,
+      "precip": 0.9,
       "temp": 7
      },
      {
@@ -398,30 +186,30 @@
       "isNow": false,
       "label": "Regen",
       "precip": 1.8,
-      "temp": 7
+      "temp": 6
      },
      {
       "hour": "21:00",
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 1.2,
-      "temp": 7
+      "precip": 1.6,
+      "temp": 6
      },
      {
       "hour": "22:00",
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 1.0,
-      "temp": 7
+      "precip": 1.4,
+      "temp": 6
      },
      {
       "hour": "23:00",
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0.8,
+      "precip": 1.4,
       "temp": 6
      }
     ],
@@ -433,15 +221,15 @@
    },
    {
     "cold": {
-     "temp": 0,
-     "time": "21:00"
+     "temp": 1,
+     "time": "23:00"
     },
     "date": "2026-12-11",
     "day": "FR",
     "hi": 6,
     "hot": {
      "temp": 6,
-     "time": "00:00"
+     "time": "03:00"
     },
     "hours": [
      {
@@ -449,7 +237,7 @@
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0.5,
+      "precip": 1.4,
       "temp": 6
      },
      {
@@ -457,43 +245,11 @@
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0.2,
+      "precip": 1.0,
       "temp": 6
      },
      {
       "hour": "02:00",
-      "icon": "☂︎",
-      "isNow": false,
-      "label": "Schauer",
-      "precip": 0.2,
-      "temp": 6
-     },
-     {
-      "hour": "03:00",
-      "icon": "☁︎",
-      "isNow": false,
-      "label": "bewölkt",
-      "precip": 0,
-      "temp": 6
-     },
-     {
-      "hour": "04:00",
-      "icon": "☂︎",
-      "isNow": false,
-      "label": "Regen",
-      "precip": 0.4,
-      "temp": 6
-     },
-     {
-      "hour": "05:00",
-      "icon": "☂︎",
-      "isNow": false,
-      "label": "Regen",
-      "precip": 0.6,
-      "temp": 6
-     },
-     {
-      "hour": "06:00",
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
@@ -501,19 +257,51 @@
       "temp": 6
      },
      {
+      "hour": "03:00",
+      "icon": "☂︎",
+      "isNow": false,
+      "label": "Schauer",
+      "precip": 0.2,
+      "temp": 6
+     },
+     {
+      "hour": "04:00",
+      "icon": "☂︎",
+      "isNow": false,
+      "label": "Regen",
+      "precip": 0,
+      "temp": 6
+     },
+     {
+      "hour": "05:00",
+      "icon": "☂︎",
+      "isNow": false,
+      "label": "Regen",
+      "precip": 0.4,
+      "temp": 6
+     },
+     {
+      "hour": "06:00",
+      "icon": "☂︎",
+      "isNow": false,
+      "label": "Regen",
+      "precip": 0.5,
+      "temp": 6
+     },
+     {
       "hour": "07:00",
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0.9,
-      "temp": 5
+      "precip": 1.0,
+      "temp": 6
      },
      {
       "hour": "08:00",
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 2.8,
+      "precip": 1.2,
       "temp": 2
      },
      {
@@ -521,23 +309,23 @@
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0.6,
-      "temp": 1
+      "precip": 0.2,
+      "temp": 2
      },
      {
       "hour": "10:00",
-      "icon": "❄︎",
+      "icon": "☁︎",
       "isNow": false,
-      "label": "Schnee",
-      "precip": 0.3,
-      "temp": 1
+      "label": "bewölkt",
+      "precip": 0.1,
+      "temp": 2
      },
      {
       "hour": "11:00",
-      "icon": "☂︎",
+      "icon": "☁︎",
       "isNow": false,
-      "label": "Regen",
-      "precip": 0.1,
+      "label": "bewölkt",
+      "precip": 0,
       "temp": 2
      },
      {
@@ -546,29 +334,29 @@
       "isNow": false,
       "label": "bewölkt",
       "precip": 0,
-      "temp": 3
+      "temp": 2
      },
      {
       "hour": "13:00",
-      "icon": "☀︎",
-      "isNow": false,
-      "label": "leicht bewölkt",
-      "precip": 0,
-      "temp": 3
-     },
-     {
-      "hour": "14:00",
       "icon": "☁︎",
       "isNow": false,
       "label": "bewölkt",
       "precip": 0,
-      "temp": 3
+      "temp": 2
+     },
+     {
+      "hour": "14:00",
+      "icon": "☂︎",
+      "isNow": false,
+      "label": "Regen",
+      "precip": 0.1,
+      "temp": 2
      },
      {
       "hour": "15:00",
-      "icon": "☀︎",
+      "icon": "☁︎",
       "isNow": false,
-      "label": "leicht bewölkt",
+      "label": "bewölkt",
       "precip": 0,
       "temp": 3
      },
@@ -582,43 +370,255 @@
      },
      {
       "hour": "17:00",
-      "icon": "☀︎",
+      "icon": "☁︎",
       "isNow": false,
-      "label": "leicht bewölkt",
+      "label": "bewölkt",
       "precip": 0,
-      "temp": 1
+      "temp": 2
      },
      {
       "hour": "18:00",
-      "icon": "☀︎",
+      "icon": "☁︎",
       "isNow": false,
-      "label": "leicht bewölkt",
+      "label": "bewölkt",
       "precip": 0,
-      "temp": 1
+      "temp": 2
      },
      {
       "hour": "19:00",
-      "icon": "☀︎",
+      "icon": "☁︎",
       "isNow": false,
-      "label": "leicht bewölkt",
+      "label": "bewölkt",
+      "precip": 0,
+      "temp": 2
+     },
+     {
+      "hour": "20:00",
+      "icon": "☁︎",
+      "isNow": false,
+      "label": "bewölkt",
+      "precip": 0,
+      "temp": 2
+     },
+     {
+      "hour": "21:00",
+      "icon": "❄︎",
+      "isNow": false,
+      "label": "Schnee",
+      "precip": 0.1,
+      "temp": 2
+     },
+     {
+      "hour": "22:00",
+      "icon": "❄︎",
+      "isNow": false,
+      "label": "Schnee",
+      "precip": 0.1,
+      "temp": 1
+     },
+     {
+      "hour": "23:00",
+      "icon": "❄︎",
+      "isNow": false,
+      "label": "Schnee",
+      "precip": 0.3,
+      "temp": 1
+     }
+    ],
+    "icon": "☂︎",
+    "label": "Schauer",
+    "lo": 1,
+    "sunrise": "07:53",
+    "sunset": "16:19"
+   },
+   {
+    "cold": {
+     "temp": 1,
+     "time": "08:00"
+    },
+    "date": "2026-12-12",
+    "day": "SA",
+    "hi": 3,
+    "hot": {
+     "temp": 3,
+     "time": "14:00"
+    },
+    "hours": [
+     {
+      "hour": "00:00",
+      "icon": "❄︎",
+      "isNow": false,
+      "label": "Schneeschauer",
+      "precip": 0.5,
+      "temp": 1
+     },
+     {
+      "hour": "01:00",
+      "icon": "❄︎",
+      "isNow": false,
+      "label": "Schneeschauer",
+      "precip": 0.1,
+      "temp": 1
+     },
+     {
+      "hour": "02:00",
+      "icon": "☁︎",
+      "isNow": false,
+      "label": "bewölkt",
       "precip": 0,
       "temp": 1
      },
      {
-      "hour": "20:00",
+      "hour": "03:00",
+      "icon": "☁︎",
+      "isNow": false,
+      "label": "bewölkt",
+      "precip": 0,
+      "temp": 1
+     },
+     {
+      "hour": "04:00",
+      "icon": "❄︎",
+      "isNow": false,
+      "label": "Schneeschauer",
+      "precip": 0,
+      "temp": 1
+     },
+     {
+      "hour": "05:00",
+      "icon": "❄︎",
+      "isNow": false,
+      "label": "Schneeschauer",
+      "precip": 0.1,
+      "temp": 1
+     },
+     {
+      "hour": "06:00",
+      "icon": "❄︎",
+      "isNow": false,
+      "label": "Schneeschauer",
+      "precip": 0.1,
+      "temp": 1
+     },
+     {
+      "hour": "07:00",
+      "icon": "❄︎",
+      "isNow": false,
+      "label": "Schneeschauer",
+      "precip": 0.1,
+      "temp": 1
+     },
+     {
+      "hour": "08:00",
+      "icon": "☁︎",
+      "isNow": false,
+      "label": "bewölkt",
+      "precip": 0,
+      "temp": 1
+     },
+     {
+      "hour": "09:00",
+      "icon": "☁︎",
+      "isNow": false,
+      "label": "bewölkt",
+      "precip": 0,
+      "temp": 1
+     },
+     {
+      "hour": "10:00",
+      "icon": "☁︎",
+      "isNow": false,
+      "label": "bewölkt",
+      "precip": 0,
+      "temp": 1
+     },
+     {
+      "hour": "11:00",
       "icon": "☀︎",
       "isNow": false,
       "label": "leicht bewölkt",
       "precip": 0,
-      "temp": 0
+      "temp": 2
+     },
+     {
+      "hour": "12:00",
+      "icon": "☀︎",
+      "isNow": false,
+      "label": "leicht bewölkt",
+      "precip": 0,
+      "temp": 2
+     },
+     {
+      "hour": "13:00",
+      "icon": "☀︎",
+      "isNow": false,
+      "label": "leicht bewölkt",
+      "precip": 0,
+      "temp": 3
+     },
+     {
+      "hour": "14:00",
+      "icon": "☀︎",
+      "isNow": false,
+      "label": "leicht bewölkt",
+      "precip": 0,
+      "temp": 3
+     },
+     {
+      "hour": "15:00",
+      "icon": "❄︎",
+      "isNow": false,
+      "label": "Schneeschauer",
+      "precip": 0.1,
+      "temp": 3
+     },
+     {
+      "hour": "16:00",
+      "icon": "☁︎",
+      "isNow": false,
+      "label": "bewölkt",
+      "precip": 0,
+      "temp": 2
+     },
+     {
+      "hour": "17:00",
+      "icon": "☁︎",
+      "isNow": false,
+      "label": "bewölkt",
+      "precip": 0,
+      "temp": 2
+     },
+     {
+      "hour": "18:00",
+      "icon": "☁︎",
+      "isNow": false,
+      "label": "bewölkt",
+      "precip": 0,
+      "temp": 2
+     },
+     {
+      "hour": "19:00",
+      "icon": "☁︎",
+      "isNow": false,
+      "label": "bewölkt",
+      "precip": 0,
+      "temp": 2
+     },
+     {
+      "hour": "20:00",
+      "icon": "☁︎",
+      "isNow": false,
+      "label": "bewölkt",
+      "precip": 0,
+      "temp": 2
      },
      {
       "hour": "21:00",
-      "icon": "☀︎",
+      "icon": "☁︎",
       "isNow": false,
-      "label": "leicht bewölkt",
+      "label": "bewölkt",
       "precip": 0,
-      "temp": 0
+      "temp": 2
      },
      {
       "hour": "22:00",
@@ -626,7 +626,7 @@
       "isNow": false,
       "label": "leicht bewölkt",
       "precip": 0,
-      "temp": 0
+      "temp": 1
      },
      {
       "hour": "23:00",
@@ -634,13 +634,13 @@
       "isNow": false,
       "label": "leicht bewölkt",
       "precip": 0,
-      "temp": 0
+      "temp": 1
      }
     ],
-    "icon": "☂︎",
-    "label": "Schauer",
-    "lo": 0,
-    "sunrise": "07:53",
+    "icon": "❄︎",
+    "label": "Schneeschauer",
+    "lo": 1,
+    "sunrise": "07:54",
     "sunset": "16:19"
    }
   ]
@@ -655,234 +655,22 @@
   "days": [
    {
     "cold": {
-     "temp": 0,
-     "time": "02:00"
-    },
-    "date": "2026-12-09",
-    "day": "HEUTE",
-    "hi": 5,
-    "hot": {
-     "temp": 5,
-     "time": "23:00"
-    },
-    "hours": [
-     {
-      "hour": "00:00",
-      "icon": "☁︎",
-      "isNow": false,
-      "label": "bewölkt",
-      "precip": 0,
-      "temp": 1
-     },
-     {
-      "hour": "01:00",
-      "icon": "☁︎",
-      "isNow": false,
-      "label": "bewölkt",
-      "precip": 0,
-      "temp": 0
-     },
-     {
-      "hour": "02:00",
-      "icon": "☁︎",
-      "isNow": false,
-      "label": "bewölkt",
-      "precip": 0,
-      "temp": 0
-     },
-     {
-      "hour": "03:00",
-      "icon": "☁︎",
-      "isNow": false,
-      "label": "bewölkt",
-      "precip": 0,
-      "temp": 1
-     },
-     {
-      "hour": "04:00",
-      "icon": "☁︎",
-      "isNow": false,
-      "label": "bewölkt",
-      "precip": 0,
-      "temp": 1
-     },
-     {
-      "hour": "05:00",
-      "icon": "☁︎",
-      "isNow": false,
-      "label": "bewölkt",
-      "precip": 0,
-      "temp": 0
-     },
-     {
-      "hour": "06:00",
-      "icon": "☁︎",
-      "isNow": false,
-      "label": "bewölkt",
-      "precip": 0,
-      "temp": 1
-     },
-     {
-      "hour": "07:00",
-      "icon": "☁︎",
-      "isNow": false,
-      "label": "bewölkt",
-      "precip": 0,
-      "temp": 1
-     },
-     {
-      "hour": "08:00",
-      "icon": "❄︎",
-      "isNow": false,
-      "label": "Schnee",
-      "precip": 0.1,
-      "temp": 1
-     },
-     {
-      "hour": "09:00",
-      "icon": "❄︎",
-      "isNow": false,
-      "label": "Schnee",
-      "precip": 0.6,
-      "temp": 1
-     },
-     {
-      "hour": "10:00",
-      "icon": "❄︎",
-      "isNow": false,
-      "label": "Schnee",
-      "precip": 0.6,
-      "temp": 1
-     },
-     {
-      "hour": "11:00",
-      "icon": "❄︎",
-      "isNow": false,
-      "label": "Schnee",
-      "precip": 0.7,
-      "temp": 2
-     },
-     {
-      "hour": "12:00",
-      "icon": "☂︎",
-      "isNow": false,
-      "label": "Regen",
-      "precip": 0.8,
-      "temp": 2
-     },
-     {
-      "hour": "13:00",
-      "icon": "☂︎",
-      "isNow": false,
-      "label": "Regen",
-      "precip": 0.1,
-      "temp": 3
-     },
-     {
-      "hour": "14:00",
-      "icon": "☂︎",
-      "isNow": false,
-      "label": "Regen",
-      "precip": 0.2,
-      "temp": 3
-     },
-     {
-      "hour": "15:00",
-      "icon": "☂︎",
-      "isNow": false,
-      "label": "Regen",
-      "precip": 0.4,
-      "temp": 3
-     },
-     {
-      "hour": "16:00",
-      "icon": "☂︎",
-      "isNow": false,
-      "label": "Regen",
-      "precip": 0.1,
-      "temp": 3
-     },
-     {
-      "hour": "17:00",
-      "icon": "☂︎",
-      "isNow": false,
-      "label": "Regen",
-      "precip": 0.6,
-      "temp": 3
-     },
-     {
-      "hour": "18:00",
-      "icon": "☂︎",
-      "isNow": false,
-      "label": "Regen",
-      "precip": 0.2,
-      "temp": 4
-     },
-     {
-      "hour": "19:00",
-      "icon": "☂︎",
-      "isNow": true,
-      "label": "Regen",
-      "precip": 0,
-      "temp": 4
-     },
-     {
-      "hour": "20:00",
-      "icon": "☁︎",
-      "isNow": false,
-      "label": "bewölkt",
-      "precip": 0,
-      "temp": 4
-     },
-     {
-      "hour": "21:00",
-      "icon": "☂︎",
-      "isNow": false,
-      "label": "Regen",
-      "precip": 0.1,
-      "temp": 4
-     },
-     {
-      "hour": "22:00",
-      "icon": "☁︎",
-      "isNow": false,
-      "label": "bewölkt",
-      "precip": 0,
-      "temp": 5
-     },
-     {
-      "hour": "23:00",
-      "icon": "☁︎",
-      "isNow": false,
-      "label": "bewölkt",
-      "precip": 0,
-      "temp": 5
-     }
-    ],
-    "icon": "❄︎",
-    "label": "Schnee",
-    "lo": 0,
-    "sunrise": "08:02",
-    "sunset": "16:27"
-   },
-   {
-    "cold": {
      "temp": 5,
      "time": "00:00"
     },
     "date": "2026-12-10",
-    "day": "DO",
+    "day": "HEUTE",
     "hi": 8,
     "hot": {
      "temp": 8,
-     "time": "19:00"
+     "time": "14:00"
     },
     "hours": [
      {
       "hour": "00:00",
-      "icon": "☁︎",
+      "icon": "☂︎",
       "isNow": false,
-      "label": "bewölkt",
+      "label": "Regen",
       "precip": 0,
       "temp": 5
      },
@@ -936,18 +724,18 @@
      },
      {
       "hour": "07:00",
-      "icon": "☁︎",
+      "icon": "☂︎",
       "isNow": false,
-      "label": "bewölkt",
+      "label": "Regen",
       "precip": 0,
       "temp": 6
      },
      {
       "hour": "08:00",
       "icon": "☂︎",
-      "isNow": false,
+      "isNow": true,
       "label": "Regen",
-      "precip": 0.2,
+      "precip": 0.1,
       "temp": 6
      },
      {
@@ -955,31 +743,31 @@
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0.2,
-      "temp": 7
+      "precip": 0,
+      "temp": 6
      },
      {
       "hour": "10:00",
-      "icon": "☂︎",
+      "icon": "☁︎",
       "isNow": false,
-      "label": "Regen",
-      "precip": 0.3,
+      "label": "bewölkt",
+      "precip": 0,
       "temp": 7
      },
      {
       "hour": "11:00",
-      "icon": "☂︎",
+      "icon": "☁︎",
       "isNow": false,
-      "label": "Regen",
-      "precip": 0.4,
-      "temp": 7
+      "label": "bewölkt",
+      "precip": 0,
+      "temp": 8
      },
      {
       "hour": "12:00",
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0.7,
+      "precip": 0.1,
       "temp": 8
      },
      {
@@ -987,7 +775,7 @@
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0.7,
+      "precip": 0.4,
       "temp": 8
      },
      {
@@ -1003,27 +791,11 @@
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0.8,
+      "precip": 0.4,
       "temp": 8
      },
      {
       "hour": "16:00",
-      "icon": "☂︎",
-      "isNow": false,
-      "label": "Regen",
-      "precip": 1.3,
-      "temp": 8
-     },
-     {
-      "hour": "17:00",
-      "icon": "☂︎",
-      "isNow": false,
-      "label": "Regen",
-      "precip": 1.9,
-      "temp": 8
-     },
-     {
-      "hour": "18:00",
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
@@ -1031,11 +803,27 @@
       "temp": 8
      },
      {
+      "hour": "17:00",
+      "icon": "☂︎",
+      "isNow": false,
+      "label": "Regen",
+      "precip": 1.6,
+      "temp": 8
+     },
+     {
+      "hour": "18:00",
+      "icon": "☂︎",
+      "isNow": false,
+      "label": "Regen",
+      "precip": 1.7,
+      "temp": 8
+     },
+     {
       "hour": "19:00",
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0.8,
+      "precip": 2.2,
       "temp": 8
      },
      {
@@ -1043,7 +831,7 @@
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 1.4,
+      "precip": 2.2,
       "temp": 8
      },
      {
@@ -1051,7 +839,7 @@
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 1.9,
+      "precip": 3.4,
       "temp": 8
      },
      {
@@ -1059,7 +847,7 @@
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 2.3,
+      "precip": 2.9,
       "temp": 8
      },
      {
@@ -1067,7 +855,7 @@
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0.9,
+      "precip": 2.6,
       "temp": 8
      }
     ],
@@ -1080,13 +868,13 @@
    {
     "cold": {
      "temp": 2,
-     "time": "22:00"
+     "time": "23:00"
     },
     "date": "2026-12-11",
     "day": "FR",
-    "hi": 7,
+    "hi": 8,
     "hot": {
-     "temp": 7,
+     "temp": 8,
      "time": "00:00"
     },
     "hours": [
@@ -1094,24 +882,24 @@
       "hour": "00:00",
       "icon": "☂︎",
       "isNow": false,
-      "label": "Schauer",
-      "precip": 0.2,
-      "temp": 7
+      "label": "Regen",
+      "precip": 1.3,
+      "temp": 8
      },
      {
       "hour": "01:00",
       "icon": "☂︎",
       "isNow": false,
       "label": "Schauer",
-      "precip": 0.2,
+      "precip": 0.5,
       "temp": 7
      },
      {
       "hour": "02:00",
       "icon": "☂︎",
       "isNow": false,
-      "label": "Regen",
-      "precip": 0.2,
+      "label": "Schauer",
+      "precip": 0.3,
       "temp": 7
      },
      {
@@ -1119,7 +907,7 @@
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0.7,
+      "precip": 0.3,
       "temp": 7
      },
      {
@@ -1127,56 +915,56 @@
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0.8,
-      "temp": 6
+      "precip": 1.2,
+      "temp": 7
      },
      {
       "hour": "05:00",
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 1.0,
-      "temp": 6
+      "precip": 1.2,
+      "temp": 7
      },
      {
       "hour": "06:00",
       "icon": "☂︎",
       "isNow": false,
       "label": "Regen",
-      "precip": 0.9,
-      "temp": 6
+      "precip": 0.1,
+      "temp": 7
      },
      {
       "hour": "07:00",
       "icon": "☂︎",
       "isNow": false,
-      "label": "Schauer",
-      "precip": 0.9,
-      "temp": 6
+      "label": "Regen",
+      "precip": 1.5,
+      "temp": 5
      },
      {
       "hour": "08:00",
-      "icon": "☂︎",
-      "isNow": false,
-      "label": "Regen",
-      "precip": 0.3,
-      "temp": 4
-     },
-     {
-      "hour": "09:00",
       "icon": "☁︎",
       "isNow": false,
       "label": "bewölkt",
+      "precip": 0,
+      "temp": 5
+     },
+     {
+      "hour": "09:00",
+      "icon": "☀︎",
+      "isNow": false,
+      "label": "leicht bewölkt",
       "precip": 0,
       "temp": 4
      },
      {
       "hour": "10:00",
-      "icon": "☁︎",
+      "icon": "☀︎",
       "isNow": false,
-      "label": "bewölkt",
+      "label": "leicht bewölkt",
       "precip": 0,
-      "temp": 3
+      "temp": 4
      },
      {
       "hour": "11:00",
@@ -1196,11 +984,11 @@
      },
      {
       "hour": "13:00",
-      "icon": "☀︎",
+      "icon": "☁︎",
       "isNow": false,
-      "label": "leicht bewölkt",
+      "label": "bewölkt",
       "precip": 0,
-      "temp": 4
+      "temp": 5
      },
      {
       "hour": "14:00",
@@ -1208,21 +996,21 @@
       "isNow": false,
       "label": "leicht bewölkt",
       "precip": 0,
-      "temp": 4
+      "temp": 5
      },
      {
       "hour": "15:00",
-      "icon": "☀︎",
+      "icon": "☁︎",
       "isNow": false,
-      "label": "leicht bewölkt",
+      "label": "bewölkt",
       "precip": 0,
-      "temp": 4
+      "temp": 5
      },
      {
       "hour": "16:00",
-      "icon": "☀︎",
+      "icon": "☁︎",
       "isNow": false,
-      "label": "leicht bewölkt",
+      "label": "bewölkt",
       "precip": 0,
       "temp": 4
      },
@@ -1232,22 +1020,234 @@
       "isNow": false,
       "label": "leicht bewölkt",
       "precip": 0,
-      "temp": 3
+      "temp": 4
      },
      {
       "hour": "18:00",
       "icon": "☁︎",
       "isNow": false,
       "label": "bewölkt",
-      "precip": 0.1,
+      "precip": 0,
       "temp": 3
      },
      {
       "hour": "19:00",
+      "icon": "☁︎",
+      "isNow": false,
+      "label": "bewölkt",
+      "precip": 0,
+      "temp": 3
+     },
+     {
+      "hour": "20:00",
+      "icon": "☁︎",
+      "isNow": false,
+      "label": "bewölkt",
+      "precip": 0,
+      "temp": 2
+     },
+     {
+      "hour": "21:00",
+      "icon": "☂︎",
+      "isNow": false,
+      "label": "Regen",
+      "precip": 0.1,
+      "temp": 2
+     },
+     {
+      "hour": "22:00",
+      "icon": "☂︎",
+      "isNow": false,
+      "label": "Regen",
+      "precip": 0.4,
+      "temp": 2
+     },
+     {
+      "hour": "23:00",
+      "icon": "☂︎",
+      "isNow": false,
+      "label": "Regen",
+      "precip": 0.6,
+      "temp": 2
+     }
+    ],
+    "icon": "☂︎",
+    "label": "Schauer",
+    "lo": 2,
+    "sunrise": "08:04",
+    "sunset": "16:27"
+   },
+   {
+    "cold": {
+     "temp": 2,
+     "time": "23:00"
+    },
+    "date": "2026-12-12",
+    "day": "SA",
+    "hi": 4,
+    "hot": {
+     "temp": 4,
+     "time": "14:00"
+    },
+    "hours": [
+     {
+      "hour": "00:00",
+      "icon": "☂︎",
+      "isNow": false,
+      "label": "Regen",
+      "precip": 0.2,
+      "temp": 2
+     },
+     {
+      "hour": "01:00",
+      "icon": "❄︎",
+      "isNow": false,
+      "label": "Schnee",
+      "precip": 0.1,
+      "temp": 2
+     },
+     {
+      "hour": "02:00",
+      "icon": "☁︎",
+      "isNow": false,
+      "label": "bewölkt",
+      "precip": 0,
+      "temp": 2
+     },
+     {
+      "hour": "03:00",
+      "icon": "☀︎",
+      "isNow": false,
+      "label": "leicht bewölkt",
+      "precip": 0,
+      "temp": 2
+     },
+     {
+      "hour": "04:00",
+      "icon": "☀︎",
+      "isNow": false,
+      "label": "leicht bewölkt",
+      "precip": 0,
+      "temp": 2
+     },
+     {
+      "hour": "05:00",
+      "icon": "☁︎",
+      "isNow": false,
+      "label": "bewölkt",
+      "precip": 0.1,
+      "temp": 2
+     },
+     {
+      "hour": "06:00",
+      "icon": "☀︎",
+      "isNow": false,
+      "label": "leicht bewölkt",
+      "precip": 0.1,
+      "temp": 2
+     },
+     {
+      "hour": "07:00",
+      "icon": "☀︎",
+      "isNow": false,
+      "label": "leicht bewölkt",
+      "precip": 0.3,
+      "temp": 2
+     },
+     {
+      "hour": "08:00",
+      "icon": "☂︎",
+      "isNow": false,
+      "label": "Schauer",
+      "precip": 0.2,
+      "temp": 2
+     },
+     {
+      "hour": "09:00",
+      "icon": "☁︎",
+      "isNow": false,
+      "label": "bewölkt",
+      "precip": 0.1,
+      "temp": 2
+     },
+     {
+      "hour": "10:00",
+      "icon": "☁︎",
+      "isNow": false,
+      "label": "bewölkt",
+      "precip": 0.1,
+      "temp": 2
+     },
+     {
+      "hour": "11:00",
+      "icon": "☂︎",
+      "isNow": false,
+      "label": "Schauer",
+      "precip": 0.2,
+      "temp": 3
+     },
+     {
+      "hour": "12:00",
+      "icon": "☀︎",
+      "isNow": false,
+      "label": "leicht bewölkt",
+      "precip": 0.1,
+      "temp": 4
+     },
+     {
+      "hour": "13:00",
       "icon": "❄︎",
       "isNow": false,
       "label": "Schneeschauer",
       "precip": 0.2,
+      "temp": 4
+     },
+     {
+      "hour": "14:00",
+      "icon": "☁︎",
+      "isNow": false,
+      "label": "bewölkt",
+      "precip": 0.1,
+      "temp": 4
+     },
+     {
+      "hour": "15:00",
+      "icon": "☁︎",
+      "isNow": false,
+      "label": "bewölkt",
+      "precip": 0.1,
+      "temp": 4
+     },
+     {
+      "hour": "16:00",
+      "icon": "☂︎",
+      "isNow": false,
+      "label": "Regen",
+      "precip": 0.2,
+      "temp": 4
+     },
+     {
+      "hour": "17:00",
+      "icon": "☁︎",
+      "isNow": false,
+      "label": "bewölkt",
+      "precip": 0,
+      "temp": 3
+     },
+     {
+      "hour": "18:00",
+      "icon": "☀︎",
+      "isNow": false,
+      "label": "leicht bewölkt",
+      "precip": 0,
+      "temp": 3
+     },
+     {
+      "hour": "19:00",
+      "icon": "☀︎",
+      "isNow": false,
+      "label": "leicht bewölkt",
+      "precip": 0,
       "temp": 2
      },
      {
@@ -1260,33 +1260,33 @@
      },
      {
       "hour": "21:00",
-      "icon": "☁︎",
+      "icon": "☀︎",
       "isNow": false,
-      "label": "bewölkt",
-      "precip": 0.1,
+      "label": "leicht bewölkt",
+      "precip": 0,
       "temp": 2
      },
      {
       "hour": "22:00",
-      "icon": "☁︎",
+      "icon": "☀︎",
       "isNow": false,
-      "label": "bewölkt",
+      "label": "leicht bewölkt",
       "precip": 0,
       "temp": 2
      },
      {
       "hour": "23:00",
-      "icon": "☁︎",
+      "icon": "☀︎",
       "isNow": false,
-      "label": "bewölkt",
+      "label": "klar",
       "precip": 0,
       "temp": 2
      }
     ],
     "icon": "❄︎",
     "label": "Schneeschauer",
-    "lo": 2,
-    "sunrise": "08:04",
+    "lo": 1,
+    "sunrise": "08:05",
     "sunset": "16:27"
    }
   ]
