@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-24T14:34:34+00:00",
+ "checkedAt": "2026-12-24T20:25:41+00:00",
  "etfs": [
   {
    "changePct": 70.4,
@@ -175,11 +175,11 @@
  "lookbackYears": 3,
  "searchIndex": [
   {
-   "changePct": 77.6,
-   "changePctDaily": 0.1,
+   "changePct": 79.1,
+   "changePctDaily": 0.9,
    "currency": "USD",
    "name": "Apple",
-   "price": 342.92,
+   "price": 345.67,
    "spark": [
     193.05,
     185.04,
@@ -204,7 +204,7 @@
     312.41,
     337.02,
     342.37,
-    342.92
+    345.67
    ],
    "symbol": "AAPL"
   },
@@ -311,11 +311,11 @@
    "symbol": "ALV.DE"
   },
   {
-   "changePct": 79.2,
-   "changePctDaily": 0.6,
+   "changePct": 78.7,
+   "changePctDaily": 0.4,
    "currency": "USD",
    "name": "Amazon.com",
-   "price": 274.94,
+   "price": 274.21,
    "spark": [
     153.41,
     168.64,
@@ -340,7 +340,7 @@
     272.26,
     249.27,
     259.3,
-    274.94
+    274.21
    ],
    "symbol": "AMZN"
   },
@@ -447,11 +447,11 @@
    "symbol": "DHL.DE"
   },
   {
-   "changePct": 49.1,
-   "changePctDaily": 0.5,
+   "changePct": 49.8,
+   "changePctDaily": 1.0,
    "currency": "USD",
    "name": "Walt Disney Company (The)",
-   "price": 135.57,
+   "price": 136.27,
    "spark": [
     90.95,
     110.46,
@@ -476,7 +476,7 @@
     104.68,
     103.46,
     116.75,
-    135.57
+    136.27
    ],
    "symbol": "DIS"
   },
@@ -515,11 +515,11 @@
    "symbol": "DTE.DE"
   },
   {
-   "changePct": 105.9,
-   "changePctDaily": 0.7,
+   "changePct": 107.0,
+   "changePctDaily": 1.2,
    "currency": "USD",
    "name": "Alphabet",
-   "price": 291.4,
+   "price": 292.91,
    "spark": [
     141.52,
     145.14,
@@ -544,7 +544,7 @@
     357.75,
     337.83,
     284.78,
-    291.4
+    292.91
    ],
    "symbol": "GOOGL"
   },
@@ -583,11 +583,11 @@
    "symbol": "IFX.DE"
   },
   {
-   "changePct": 84.1,
-   "changePctDaily": 0.3,
+   "changePct": 85.0,
+   "changePctDaily": 0.8,
    "currency": "USD",
    "name": "JP Morgan Chase &",
-   "price": 310.06,
+   "price": 311.5,
    "spark": [
     168.39,
     174.26,
@@ -612,16 +612,16 @@
     356.3,
     337.53,
     334.49,
-    310.06
+    311.5
    ],
    "symbol": "JPM"
   },
   {
-   "changePct": 59.9,
-   "changePctDaily": 0.1,
+   "changePct": 60.6,
+   "changePctDaily": 0.5,
    "currency": "USD",
    "name": "Coca-Cola Company (The)",
-   "price": 93.65,
+   "price": 94.07,
    "spark": [
     58.56,
     59.35,
@@ -646,7 +646,7 @@
     86.85,
     88.09,
     95.67,
-    93.65
+    94.07
    ],
    "symbol": "KO"
   },
@@ -685,11 +685,11 @@
    "symbol": "MBG.DE"
   },
   {
-   "changePct": -2.8,
-   "changePctDaily": 0.0,
+   "changePct": -2.0,
+   "changePctDaily": 0.8,
    "currency": "USD",
    "name": "McDonald's",
-   "price": 284.8,
+   "price": 287.03,
    "spark": [
     292.86,
     287.11,
@@ -714,7 +714,7 @@
     276.26,
     238.32,
     276.52,
-    284.8
+    287.03
    ],
    "symbol": "MCD"
   },
@@ -723,7 +723,7 @@
    "changePctDaily": 0.9,
    "currency": "USD",
    "name": "Meta Platforms",
-   "price": 737.0,
+   "price": 736.89,
    "spark": [
     354.83,
     460.12,
@@ -748,16 +748,16 @@
     589.9,
     744.1,
     610.15,
-    737.0
+    736.89
    ],
    "symbol": "META"
   },
   {
-   "changePct": 23.9,
-   "changePctDaily": 0.9,
+   "changePct": 24.5,
+   "changePctDaily": 1.4,
    "currency": "USD",
    "name": "Microsoft",
-   "price": 464.25,
+   "price": 466.63,
    "spark": [
     374.66,
     406.32,
@@ -782,7 +782,7 @@
     499.86,
     500.59,
     530.61,
-    464.24
+    466.63
    ],
    "symbol": "MSFT"
   },
@@ -821,11 +821,11 @@
    "symbol": "MUV2.DE"
   },
   {
-   "changePct": 188.1,
-   "changePctDaily": 0.8,
+   "changePct": 187.8,
+   "changePctDaily": 0.7,
    "currency": "USD",
    "name": "NVIDIA",
-   "price": 141.99,
+   "price": 141.83,
    "spark": [
     49.28,
     72.13,
@@ -850,7 +850,7 @@
     218.99,
     225.51,
     186.64,
-    141.99
+    141.83
    ],
    "symbol": "NVDA"
   },
@@ -957,11 +957,11 @@
    "symbol": "SIE.DE"
   },
   {
-   "changePct": 54.3,
-   "changePctDaily": 0.5,
+   "changePct": 53.4,
+   "changePctDaily": -0.1,
    "currency": "USD",
    "name": "Tesla",
-   "price": 395.88,
+   "price": 393.52,
    "spark": [
     256.61,
     184.02,
@@ -986,16 +986,16 @@
     319.53,
     380.12,
     358.22,
-    395.88
+    393.52
    ],
    "symbol": "TSLA"
   },
   {
-   "changePct": 71.3,
-   "changePctDaily": 0.7,
+   "changePct": 72.6,
+   "changePctDaily": 1.5,
    "currency": "USD",
    "name": "Visa",
-   "price": 443.95,
+   "price": 447.41,
    "spark": [
     259.16,
     275.81,
@@ -1020,7 +1020,7 @@
     370.47,
     361.52,
     422.65,
-    443.95
+    447.41
    ],
    "symbol": "V"
   },
@@ -1059,11 +1059,11 @@
    "symbol": "VOW3.DE"
   },
   {
-   "changePct": 137.1,
-   "changePctDaily": 0.2,
+   "changePct": 139.2,
+   "changePctDaily": 1.1,
    "currency": "USD",
    "name": "Walmart",
-   "price": 123.63,
+   "price": 124.71,
    "spark": [
     52.14,
     56.38,
@@ -1088,18 +1088,18 @@
     112.07,
     110.53,
     125.52,
-    123.63
+    124.71
    ],
    "symbol": "WMT"
   }
  ],
  "stocks": [
   {
-   "changePct": 1083.1,
-   "changePctDaily": 0.6,
+   "changePct": 1077.4,
+   "changePctDaily": 0.2,
    "currency": "USD",
    "name": "Palantir Technologies",
-   "price": 209.17,
+   "price": 208.16,
    "spark": [
     17.68,
     24.01,
@@ -1124,16 +1124,16 @@
     155.92,
     191.79,
     160.38,
-    209.17
+    208.16
    ],
    "symbol": "PLTR"
   },
   {
-   "changePct": 362.7,
+   "changePct": 362.8,
    "changePctDaily": 0.4,
    "currency": "USD",
    "name": "Cloudflare",
-   "price": 396.83,
+   "price": 396.92,
    "spark": [
     85.76,
     99.88,
@@ -1158,16 +1158,16 @@
     284.43,
     352.33,
     268.75,
-    396.83
+    396.92
    ],
    "symbol": "NET"
   },
   {
-   "changePct": 303.2,
-   "changePctDaily": 1.1,
+   "changePct": 302.7,
+   "changePctDaily": 1.0,
    "currency": "USD",
    "name": "CrowdStrike Holdings",
-   "price": 259.96,
+   "price": 259.64,
    "spark": [
     64.47,
     80.61,
@@ -1192,16 +1192,16 @@
     207.39,
     262.49,
     216.9,
-    259.96
+    259.64
    ],
    "symbol": "CRWD"
   },
   {
-   "changePct": 131.7,
-   "changePctDaily": 1.6,
+   "changePct": 130.1,
+   "changePctDaily": 0.8,
    "currency": "USD",
    "name": "Shopify",
-   "price": 181.25,
+   "price": 179.99,
    "spark": [
     78.21,
     77.18,
@@ -1226,16 +1226,16 @@
     147.44,
     142.34,
     148.91,
-    181.25
+    179.99
    ],
    "symbol": "SHOP"
   },
   {
-   "changePct": 79.1,
-   "changePctDaily": 0.5,
+   "changePct": 78.7,
+   "changePctDaily": 0.4,
    "currency": "USD",
    "name": "Amazon.com",
-   "price": 274.74,
+   "price": 274.21,
    "spark": [
     153.41,
     168.64,
@@ -1260,7 +1260,7 @@
     272.26,
     249.27,
     259.3,
-    274.74
+    274.21
    ],
    "symbol": "AMZN"
   }
